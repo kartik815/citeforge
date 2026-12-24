@@ -1,0 +1,5 @@
+{"request_id": "1eb3dd0e", "timestamp": "2026-12-24T05:55:02.246445+00:00", "model": "groq:openai/gpt-oss-20b", "prompt_version": "baseline_v1", "input_tokens": 129, "output_tokens": 304, "latency_s": 0.907, "cost_usd": 3.1e-05}
+{"request_id": "72689268", "timestamp": "2026-12-24T05:55:09.308415+00:00", "model": "groq:openai/gpt-oss-20b", "prompt_version": "baseline_v1", "input_tokens": 131, "output_tokens": 103, "latency_s": 0.56, "cost_usd": 1.5e-05}
+{"request_id": "28752af7", "timestamp": "2026-12-24T05:55:16.665181+00:00", "model": "groq:openai/gpt-oss-20b", "prompt_version": "baseline_v1", "input_tokens": 128, "output_tokens": 191, "latency_s": 0.851, "cost_usd": 2.2e-05}
+{"request_id": "6c6b3af3", "timestamp": "2026-12-24T05:55:23.793822+00:00", "model": "groq:openai/gpt-oss-20b", "prompt_version": "baseline_v1", "input_tokens": 133, "output_tokens": 107, "latency_s": 0.622, "cost_usd": 1.5e-05}
+{"request_id": "4d84d173", "timestamp": "2026-12-24T05:55:30.819457+00:00", "model": "groq:openai/gpt-oss-20b", "prompt_version": "baseline_v1", "input_tokens": 122, "output_tokens": 56, "latency_s": 0.523, "cost_usd": 1.1e-05}
